@@ -1,0 +1,29 @@
+.get-button {
+  margin-top: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #333;
+  color: #f1f1f1;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  max-width: 400px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.get-button:hover {
+  background-color: #444;
+}
+
+.left-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  /* ✅ Vertical center */
+  align-items: center;      /* ✅ Horizontal center */
+  padding: 2rem;
+  border-right: 1px solid #333;
+  background-color: #1e1e1e;
+}
+
